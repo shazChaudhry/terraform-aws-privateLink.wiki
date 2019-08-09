@@ -5,7 +5,7 @@ This reverse proxy can also be used for installing packages such as pgadmin or j
 #### Open a terminal and start squid container
 `docker-compose up`
 
-### open a new terminal and connect to reverse proxy on localhost. The <HOST> here is the remote machine IP
+#### open a new terminal and connect to reverse proxy on localhost. The <HOST> here is the remote machine IP
 ```
 ssh -R 19999:localhost:3128 <HOST>
 sudo su -
@@ -23,5 +23,5 @@ export variables:
 - export ftp_proxy=http://localhost:3128
 ```
 
-### Reference:
+#### Reference:
 - [sameersbn/docker-squid](https://github.com/sameersbn/docker-squid)
