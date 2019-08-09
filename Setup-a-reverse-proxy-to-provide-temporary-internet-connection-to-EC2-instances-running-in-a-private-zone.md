@@ -19,7 +19,7 @@ install packages:
 - apt-get install fio
 - fio --help
 
-export variables:
+export variables if you would like to use things like wget:
 - export http_proxy=http://localhost:19999
 - export https_proxy=http://localhost:19999
 - export ftp_proxy=http://localhost:3128
